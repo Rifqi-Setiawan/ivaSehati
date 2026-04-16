@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF4B91; /* Vibrant Pink */
+  --color-secondary: #FFEAEF; /* Soft Blush */
+  --color-accent: #FF76A7; /* Lighter Accent Pink */
+  --color-text-main: #2D3250; /* Deep Indigo for softer contrast */
+  --color-text-light: #7077A1; /* Soft Indigo Gray */
+  --color-success: #10B981; 
+  --color-border: #FCDAEE; 
+  
+  --font-sans: 'Outfit', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#FFF8FA] text-text-main font-sans selection:bg-secondary selection:text-primary;
+  }
+}
